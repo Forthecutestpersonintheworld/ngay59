@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎼</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="experience" data-phase="idle">
+    <div class="background-layer background-layer--base"></div>
+    <div class="background-layer background-layer--glow"></div>
+    <div class="background-layer background-layer--grain"></div>
+
+    <section class="hero">
+      <div class="hero__image-wrap">
+        <div class="hero__image hero__image--back"></div>
+        <div class="hero__image hero__image--front"></div>
+        <div class="hero__window-light"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow">hihi</p>
+        <h1 class="title">
+          Yêu Châu
+          <span>nhất trên đời!</span>
+        </h1>
+        <p class="subtitle" id="subtitle">
+          nhan play nhe
+        </p>
+
+        <div class="controls">
+          <button class="play-button" id="playButton" type="button" aria-pressed="false">
+            <span class="play-button__label">Play our moment</span>
+            <span class="play-button__hint">nhan de bat dau</span>
+          </button>
+
+          <div class="meta">
+            <div class="meta__line">
+              <span>Track time</span>
+              <span id="timeLabel">00:00 / 03:26</span>
+            </div>
+            <div class="progress" aria-hidden="true">
+              <span class="progress__bar" id="progressBar"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="audio" src="1.mp3" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
